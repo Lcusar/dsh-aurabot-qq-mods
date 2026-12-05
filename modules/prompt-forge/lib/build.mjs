@@ -1,4 +1,4 @@
-// 拼提示词：把人设那套七段骨架、配色挑法、以及几条硬规矩，做成可以重复跑的函数。
+// 拼提示词：把人设那套九段骨架、配色挑法、以及几条硬规矩，做成可以重复跑的函数。
 
 // 七段的固定开头和结尾，一个字都不能改
 export const HEAD = '(masterpiece, best quality, highres:1.2), 1girl, solo, full body,'
