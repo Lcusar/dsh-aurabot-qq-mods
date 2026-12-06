@@ -25,6 +25,7 @@ export function normalizeScene(raw, index = 0) {
     palette: str(s.palette),
     outfit: list(s.outfit),
     hint: str(s.hint),
+    memoryKeys: list(s.memoryKeys),
   }
 }
 
